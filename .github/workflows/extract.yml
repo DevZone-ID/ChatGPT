@@ -14,14 +14,14 @@ contents: write
 jobs:
 extract:
 runs-on: ubuntu-latest
-
 steps:
-  - name: Checkout repository
-    uses: actions/checkout@v4
+- name: Checkout repository
+uses: actions/checkout@v4
 
   - name: Download ZIP
-    run: |
-      curl -L "${{ inputs.zip_url }}" -o archive.zip
+    env:
+      ZIP_URL: ${{ inputs.zip_url }}
+    run: curl -L "$ZIP_URL" -o archive.zip
 
   - name: Extract ZIP
     run: |
@@ -33,10 +33,8 @@ steps:
     run: |
       cp -r extracted/. .
       rm -rf extracted
-
       git config user.name "github-actions[bot]"
       git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
       git add .
-      git commit -m "Extract ZIP archive" || echo "No changes"
+      git commit -m "Extract ZIP archive" || exit 0
       git push

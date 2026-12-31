@@ -1,0 +1,28 @@
+{
+  "name": "chatgpt_resources.zip",
+  "format": "ZIP",
+  "statistics": {
+    "total_files": 201,
+    "total_directories": 20,
+    "total_entries": 221,
+    "total_unpacked_size": 4823449,
+    "total_packed_size": 1468006,
+    "compression_ratio": 69.56
+  },
+  "structure": {
+    "root_directory": "chatgpt.com/",
+    "maximum_depth": 8,
+    "file_extensions": {
+      ".js": 150,
+      ".json": 45,
+      ".html": 2,
+      ".svg": 1,
+      ".bin": 3
+    }
+  },
+  "constraints": {
+    "content_included": false,
+    "structure_only": true,
+    "binary_contents_readable": false
+  }
+}

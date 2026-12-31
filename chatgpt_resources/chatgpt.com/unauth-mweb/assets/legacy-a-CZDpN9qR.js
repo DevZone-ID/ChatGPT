@@ -1,1 +1,0 @@
-var e=e=>{let r=/^var\((--[^,)]+)\)$/u.exec(e);if(null==r||!r[1])throw TypeError(`Expected a StyleX variable reference, received ${e}`);return r[1]};export{e as t};

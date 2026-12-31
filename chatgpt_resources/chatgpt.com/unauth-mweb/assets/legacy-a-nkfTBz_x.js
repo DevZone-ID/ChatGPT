@@ -1,1 +1,0 @@
-import{Cs as a,cs as e}from"./legacy-octane-shell-shared-DZaMYzGV.js";var s=()=>({...e(),...a(),"OAI-Language":document.documentElement.lang||"en-US"});export{s as t};

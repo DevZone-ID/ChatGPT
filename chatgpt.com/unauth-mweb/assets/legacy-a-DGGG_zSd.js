@@ -1,0 +1,1 @@
+var n={container:"document-panels",wide:"@container document-panels (min-width: 1260px)",minimumWidth:1260,width:"420px",authWidth:"max(20rem, 25vw)",gap:"24px"},x={x1nx8xdy:"x1nx8xdy",$$css:!0},a={xemkugh:"xemkugh",$$css:!0};export{x as n,n as r,a as t};

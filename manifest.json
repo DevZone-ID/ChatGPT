@@ -1,0 +1,1889 @@
+[
+  {
+    "index": 1,
+    "url": "https://chatgpt.com/unauth-mweb/events/statsc/flush",
+    "status": 200,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 2,
+    "url": "https://chatgpt.com/unauth-mweb/events/performance",
+    "status": 204,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 3,
+    "url": "https://chatgpt.com/backend-anon/beacons/home?product=chatgpt",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/backend-anon/beacons/home.json",
+    "bytes": 27
+  },
+  {
+    "index": 4,
+    "url": "https://chatgpt.com/unauth-mweb/events/app-entry",
+    "status": 204,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 5,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-followup-client-DpZATYju.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-followup-client-DpZATYju.js",
+    "bytes": 31457
+  },
+  {
+    "index": 6,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-z3vLWSV6.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-z3vLWSV6.js",
+    "bytes": 4581
+  },
+  {
+    "index": 7,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CUkOB_Id.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CUkOB_Id.js",
+    "bytes": 3580
+  },
+  {
+    "index": 8,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-shared-B1Qu-RxW.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-shared-B1Qu-RxW.js",
+    "bytes": 32326
+  },
+  {
+    "index": 9,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-qFzSobqi.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-qFzSobqi.js",
+    "bytes": 471
+  },
+  {
+    "index": 10,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CCqMgztv.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CCqMgztv.js",
+    "bytes": 639
+  },
+  {
+    "index": 11,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake.json",
+    "bytes": 24
+  },
+  {
+    "index": 12,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-followup-retry-DkZ4KZGv.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-followup-retry-DkZ4KZGv.js",
+    "bytes": 5887
+  },
+  {
+    "index": 13,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_2.json",
+    "bytes": 24
+  },
+  {
+    "index": 14,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-lazy.conversation-source-BLfazSIY.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-lazy.conversation-source-BLfazSIY.js",
+    "bytes": 2539
+  },
+  {
+    "index": 15,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-saved-source-content-D0qa8j_b.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-saved-source-content-D0qa8j_b.js",
+    "bytes": 3899
+  },
+  {
+    "index": 16,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_3.json",
+    "bytes": 24
+  },
+  {
+    "index": 17,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CF5YHIxE.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CF5YHIxE.js",
+    "bytes": 9873
+  },
+  {
+    "index": 18,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_4.json",
+    "bytes": 24
+  },
+  {
+    "index": 19,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Sh4z2JSP.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Sh4z2JSP.js",
+    "bytes": 383
+  },
+  {
+    "index": 20,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a--vEDUkZG.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a--vEDUkZG.js",
+    "bytes": 24816
+  },
+  {
+    "index": 21,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-NLN614Pu.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-NLN614Pu.js",
+    "bytes": 8630
+  },
+  {
+    "index": 22,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BwKtyBWf.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BwKtyBWf.js",
+    "bytes": 313766
+  },
+  {
+    "index": 23,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_5.json",
+    "bytes": 24
+  },
+  {
+    "index": 24,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-FCTKveYv.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-FCTKveYv.js",
+    "bytes": 480
+  },
+  {
+    "index": 25,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-gZKIx0oi.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-gZKIx0oi.js",
+    "bytes": 58535
+  },
+  {
+    "index": 26,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BDoVtAyQ.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BDoVtAyQ.js",
+    "bytes": 10590
+  },
+  {
+    "index": 27,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Cfb69Btz.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Cfb69Btz.js",
+    "bytes": 50
+  },
+  {
+    "index": 28,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BCtsFfoK.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BCtsFfoK.js",
+    "bytes": 44953
+  },
+  {
+    "index": 29,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Bz0hAwc5.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Bz0hAwc5.js",
+    "bytes": 2418
+  },
+  {
+    "index": 30,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CAiTrrLq.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CAiTrrLq.js",
+    "bytes": 37379
+  },
+  {
+    "index": 31,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DfgG9cOL.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DfgG9cOL.js",
+    "bytes": 1279
+  },
+  {
+    "index": 32,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-ttGQsa3y.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-ttGQsa3y.js",
+    "bytes": 716
+  },
+  {
+    "index": 33,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BmFoLEJy.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BmFoLEJy.js",
+    "bytes": 11493
+  },
+  {
+    "index": 34,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-KKpZGFmP.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-KKpZGFmP.js",
+    "bytes": 1789
+  },
+  {
+    "index": 35,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DUSPfV8O.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DUSPfV8O.js",
+    "bytes": 436
+  },
+  {
+    "index": 36,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-7KG_bN8_.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-7KG_bN8_.js",
+    "bytes": 364
+  },
+  {
+    "index": 37,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CILPgb_P.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CILPgb_P.js",
+    "bytes": 1493
+  },
+  {
+    "index": 38,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Dj_XysId.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Dj_XysId.js",
+    "bytes": 18119
+  },
+  {
+    "index": 39,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BEPD1TS_.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BEPD1TS_.js",
+    "bytes": 17367
+  },
+  {
+    "index": 40,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DylbHPsM.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DylbHPsM.js",
+    "bytes": 1124
+  },
+  {
+    "index": 41,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CEZ0v137.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CEZ0v137.js",
+    "bytes": 8437
+  },
+  {
+    "index": 42,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-source-actions-B2tsF1fN.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-source-actions-B2tsF1fN.js",
+    "bytes": 1606
+  },
+  {
+    "index": 43,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a--swbdNHC.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a--swbdNHC.js",
+    "bytes": 744
+  },
+  {
+    "index": 44,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-B1C_gw1Q.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-B1C_gw1Q.js",
+    "bytes": 31331
+  },
+  {
+    "index": 45,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BJszRP_d.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BJszRP_d.js",
+    "bytes": 10501
+  },
+  {
+    "index": 46,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-3archpVo.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-3archpVo.js",
+    "bytes": 5731
+  },
+  {
+    "index": 47,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-canonical-dil-entity-actions-BurBM7e7.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-canonical-dil-entity-actions-BurBM7e7.js",
+    "bytes": 7966
+  },
+  {
+    "index": 48,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-native-content-reference-sheet-loader-BffZy3i3.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-native-content-reference-sheet-loader-BffZy3i3.js",
+    "bytes": 3794
+  },
+  {
+    "index": 49,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-y4e5dN4k.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-y4e5dN4k.js",
+    "bytes": 168586
+  },
+  {
+    "index": 50,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-B-Sx9bKi.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-B-Sx9bKi.js",
+    "bytes": 397
+  },
+  {
+    "index": 51,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-B95K5oz4.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-B95K5oz4.js",
+    "bytes": 21616
+  },
+  {
+    "index": 52,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-SEiqKr1b.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-SEiqKr1b.js",
+    "bytes": 17874
+  },
+  {
+    "index": 53,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-R1gznvg0.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-R1gznvg0.js",
+    "bytes": 2050
+  },
+  {
+    "index": 54,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-0kngSaEC.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-0kngSaEC.js",
+    "bytes": 2326
+  },
+  {
+    "index": 55,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DAo7tPg5.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DAo7tPg5.js",
+    "bytes": 8602
+  },
+  {
+    "index": 56,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Bglh0PrE.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Bglh0PrE.js",
+    "bytes": 1467
+  },
+  {
+    "index": 57,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BIAS2G1C.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BIAS2G1C.js",
+    "bytes": 8740
+  },
+  {
+    "index": 58,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-image-preview-BGu2RgAc.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-image-preview-BGu2RgAc.js",
+    "bytes": 10280
+  },
+  {
+    "index": 59,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a--f0Ea6jt.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a--f0Ea6jt.js",
+    "bytes": 2610
+  },
+  {
+    "index": 60,
+    "url": "https://chatgpt.com/unauth-mweb/assets/i18n/lazy.conversation-source/en-US-3be565eb6dc2-63d5c4fa.json",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/i18n/lazy.conversation-source/en-US-3be565eb6dc2-63d5c4fa.json",
+    "bytes": 11102
+  },
+  {
+    "index": 61,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Beg2f5Ty.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Beg2f5Ty.js",
+    "bytes": 3116
+  },
+  {
+    "index": 62,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DQ7djSbU.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DQ7djSbU.js",
+    "bytes": 1552
+  },
+  {
+    "index": 63,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BW8YWEzN.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BW8YWEzN.js",
+    "bytes": 4861
+  },
+  {
+    "index": 64,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-P_G4EhXy.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-P_G4EhXy.js",
+    "bytes": 2879
+  },
+  {
+    "index": 65,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_6.json",
+    "bytes": 24
+  },
+  {
+    "index": 66,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-tooltip-runtime-BFsB_iRs.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-tooltip-runtime-BFsB_iRs.js",
+    "bytes": 21153
+  },
+  {
+    "index": 67,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CB9bf5kY.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CB9bf5kY.js",
+    "bytes": 18400
+  },
+  {
+    "index": 68,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DtNflTDC.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DtNflTDC.js",
+    "bytes": 4940
+  },
+  {
+    "index": 69,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Bn3YZwkj.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Bn3YZwkj.js",
+    "bytes": 984
+  },
+  {
+    "index": 70,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Gouqt10W.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Gouqt10W.js",
+    "bytes": 1484
+  },
+  {
+    "index": 71,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-image-preview-client-B3OtypjH.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-image-preview-client-B3OtypjH.js",
+    "bytes": 5486
+  },
+  {
+    "index": 72,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CV5j1wLH.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CV5j1wLH.js",
+    "bytes": 605
+  },
+  {
+    "index": 73,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DOqcRgOY.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DOqcRgOY.js",
+    "bytes": 9083
+  },
+  {
+    "index": 74,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CdEG_QCT.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CdEG_QCT.js",
+    "bytes": 3693
+  },
+  {
+    "index": 75,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CQXQB7c-.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CQXQB7c-.js",
+    "bytes": 425
+  },
+  {
+    "index": 76,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BIqfcOWg.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BIqfcOWg.js",
+    "bytes": 1161
+  },
+  {
+    "index": 77,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BPMZ3VZA.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BPMZ3VZA.js",
+    "bytes": 6464
+  },
+  {
+    "index": 78,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-yH7H67TN.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-yH7H67TN.js",
+    "bytes": 1490
+  },
+  {
+    "index": 79,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Q3Q6ozaY.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Q3Q6ozaY.js",
+    "bytes": 2407
+  },
+  {
+    "index": 80,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-4zbKpiVM.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-4zbKpiVM.js",
+    "bytes": 2742
+  },
+  {
+    "index": 81,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BOczJMkr.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BOczJMkr.js",
+    "bytes": 2100
+  },
+  {
+    "index": 82,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Bo_XBSv0.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Bo_XBSv0.js",
+    "bytes": 1427
+  },
+  {
+    "index": 83,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CPdXFq3B.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CPdXFq3B.js",
+    "bytes": 1298
+  },
+  {
+    "index": 84,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DWduDAi-.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DWduDAi-.js",
+    "bytes": 1488
+  },
+  {
+    "index": 85,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-5VuxxLkA.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-5VuxxLkA.js",
+    "bytes": 1517
+  },
+  {
+    "index": 86,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CXEhLToz.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CXEhLToz.js",
+    "bytes": 662
+  },
+  {
+    "index": 87,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-D3EbowOg.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-D3EbowOg.js",
+    "bytes": 580
+  },
+  {
+    "index": 88,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-receiver-followup-command-BFQan_I0.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-receiver-followup-command-BFQan_I0.js",
+    "bytes": 4285
+  },
+  {
+    "index": 89,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Ch3skdYV.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Ch3skdYV.js",
+    "bytes": 1589
+  },
+  {
+    "index": 90,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_7.json",
+    "bytes": 24
+  },
+  {
+    "index": 91,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-registry-D2zLN1eg.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-registry-D2zLN1eg.js",
+    "bytes": 48604
+  },
+  {
+    "index": 92,
+    "url": "https://chatgpt.com/unauth-mweb/sentinel/chat-requirements/prepare",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/sentinel/chat-requirements/prepare.json",
+    "bytes": 89781
+  },
+  {
+    "index": 93,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_8.json",
+    "bytes": 24
+  },
+  {
+    "index": 94,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-assistant-ads-placement-BNs0ult3.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-assistant-ads-placement-BNs0ult3.js",
+    "bytes": 25899
+  },
+  {
+    "index": 95,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_9.json",
+    "bytes": 24
+  },
+  {
+    "index": 96,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-BYEE2fE7.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-BYEE2fE7.js",
+    "bytes": 2215
+  },
+  {
+    "index": 97,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_10.json",
+    "bytes": 24
+  },
+  {
+    "index": 98,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-8_KxQ4yz.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-8_KxQ4yz.js",
+    "bytes": 210
+  },
+  {
+    "index": 99,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_11.json",
+    "bytes": 24
+  },
+  {
+    "index": 100,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-Cu3scmbJ.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-Cu3scmbJ.js",
+    "bytes": 486
+  },
+  {
+    "index": 101,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_12.json",
+    "bytes": 24
+  },
+  {
+    "index": 102,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-wWQmXLLC.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-wWQmXLLC.js",
+    "bytes": 857
+  },
+  {
+    "index": 103,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_13.json",
+    "bytes": 24
+  },
+  {
+    "index": 104,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-nkfTBz_x.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-nkfTBz_x.js",
+    "bytes": 167
+  },
+  {
+    "index": 105,
+    "url": "https://chatgpt.com/unauth-mweb/events/business",
+    "status": 204,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 106,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_14.json",
+    "bytes": 24
+  },
+  {
+    "index": 107,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-icon-sprite-9LWtHsYX.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-icon-sprite-9LWtHsYX.js",
+    "bytes": 1393
+  },
+  {
+    "index": 108,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_15.json",
+    "bytes": 24
+  },
+  {
+    "index": 109,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-submitted-turn-presentation-TNFrC4lb.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-submitted-turn-presentation-TNFrC4lb.js",
+    "bytes": 1026
+  },
+  {
+    "index": 110,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_16.json",
+    "bytes": 24
+  },
+  {
+    "index": 111,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-turnstile-BGR0yhXL.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-turnstile-BGR0yhXL.js",
+    "bytes": 5637
+  },
+  {
+    "index": 112,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_17.json",
+    "bytes": 24
+  },
+  {
+    "index": 113,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DfAUitxA.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DfAUitxA.js",
+    "bytes": 1120
+  },
+  {
+    "index": 114,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-C1KO2j26.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-C1KO2j26.svg",
+    "bytes": 29921
+  },
+  {
+    "index": 115,
+    "url": "https://chatgpt.com/unauth-mweb/sentinel/chat-requirements/finalize",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/sentinel/chat-requirements/finalize.json",
+    "bytes": 2933
+  },
+  {
+    "index": 116,
+    "url": "https://chatgpt.com/backend-api/sentinel/sdk.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/backend-api/sentinel/sdk.js",
+    "bytes": 1560
+  },
+  {
+    "index": 117,
+    "url": "https://chatgpt.com/unauth-mweb/sentinel/chat-requirements/prepare",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/sentinel/chat-requirements/prepare_2.json",
+    "bytes": 92817
+  },
+  {
+    "index": 118,
+    "url": "https://chatgpt.com/unauth-mweb/conversation/updates?operationId=7d6c7409-b903-4ea6-b10b-1ebe3c358307",
+    "status": 200,
+    "mimeType": "application/vnd.openai.conversation-source+ndjson",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/conversation/updates.bin",
+    "bytes": 11615
+  },
+  {
+    "index": 119,
+    "url": "https://chatgpt.com/ces/v1/log_event",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/log_event.json",
+    "bytes": 16
+  },
+  {
+    "index": 120,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_18.json",
+    "bytes": 24
+  },
+  {
+    "index": 121,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-source-client-clldeS0i.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-source-client-clldeS0i.js",
+    "bytes": 4683
+  },
+  {
+    "index": 122,
+    "url": "https://chatgpt.com/sentinel/20260810913b/sdk.js",
+    "status": 304,
+    "mimeType": "application/javascript",
+    "saved": true,
+    "file": "chatgpt.com/sentinel/20260810913b/sdk.js",
+    "bytes": 33820
+  },
+  {
+    "index": 123,
+    "url": "https://chatgpt.com/unauth-mweb/scripts/html-setters-polyfill-b29d50b6b689.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/scripts/html-setters-polyfill-b29d50b6b689.js",
+    "bytes": 4481
+  },
+  {
+    "index": 124,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_19.json",
+    "bytes": 24
+  },
+  {
+    "index": 125,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-declarative-partial-updates-BDjfovzp.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-declarative-partial-updates-BDjfovzp.js",
+    "bytes": 47225
+  },
+  {
+    "index": 126,
+    "url": "https://chatgpt.com/unauth-mweb/sentinel/chat-requirements/finalize",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/sentinel/chat-requirements/finalize_2.json",
+    "bytes": 3037
+  },
+  {
+    "index": 127,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_20.json",
+    "bytes": 24
+  },
+  {
+    "index": 128,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-source-turn-C0Jkdw2Q.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-source-turn-C0Jkdw2Q.js",
+    "bytes": 20284
+  },
+  {
+    "index": 129,
+    "url": "https://chatgpt.com/backend-api/sentinel/frame.html?sv=20260810913b",
+    "status": 200,
+    "mimeType": "text/html",
+    "saved": true,
+    "file": "chatgpt.com/backend-api/sentinel/frame.html",
+    "bytes": 113
+  },
+  {
+    "index": 130,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_21.json",
+    "bytes": 24
+  },
+  {
+    "index": 131,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CB7wygoj.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CB7wygoj.js",
+    "bytes": 7570
+  },
+  {
+    "index": 132,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_22.json",
+    "bytes": 24
+  },
+  {
+    "index": 133,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-HjsaauyO.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-HjsaauyO.js",
+    "bytes": 1336
+  },
+  {
+    "index": 134,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_23.json",
+    "bytes": 24
+  },
+  {
+    "index": 135,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CZDpN9qR.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CZDpN9qR.js",
+    "bytes": 164
+  },
+  {
+    "index": 136,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_24.json",
+    "bytes": 24
+  },
+  {
+    "index": 137,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-cf1ff52C.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-cf1ff52C.js",
+    "bytes": 22545
+  },
+  {
+    "index": 138,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_25.json",
+    "bytes": 24
+  },
+  {
+    "index": 139,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-message-feedback-eligibility-DXLQKzyn.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-message-feedback-eligibility-DXLQKzyn.js",
+    "bytes": 1613
+  },
+  {
+    "index": 140,
+    "url": "https://chatgpt.com/unauth-mweb/events/page-view",
+    "status": 204,
+    "mimeType": "x-unknown",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/events/page-view.bin",
+    "bytes": 0
+  },
+  {
+    "index": 141,
+    "url": "https://chatgpt.com/sentinel/20260810913b/sdk.js",
+    "status": 304,
+    "mimeType": "application/javascript",
+    "saved": true,
+    "file": "chatgpt.com/sentinel/20260810913b/sdk_2.js",
+    "bytes": 33820
+  },
+  {
+    "index": 142,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_26.json",
+    "bytes": 24
+  },
+  {
+    "index": 143,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-B8j6SoHa.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-B8j6SoHa.js",
+    "bytes": 145
+  },
+  {
+    "index": 144,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_27.json",
+    "bytes": 24
+  },
+  {
+    "index": 145,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CIJpJulR.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CIJpJulR.js",
+    "bytes": 171
+  },
+  {
+    "index": 146,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_28.json",
+    "bytes": 24
+  },
+  {
+    "index": 147,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-client-i18n-scopes-CFmx_Mf4.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-client-i18n-scopes-CFmx_Mf4.js",
+    "bytes": 68889
+  },
+  {
+    "index": 148,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_29.json",
+    "bytes": 24
+  },
+  {
+    "index": 149,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-message-feedback-controls-CmAJow_e.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-message-feedback-controls-CmAJow_e.js",
+    "bytes": 8831
+  },
+  {
+    "index": 150,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_30.json",
+    "bytes": 24
+  },
+  {
+    "index": 151,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-source-dil-1PYaqgQ6.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-source-dil-1PYaqgQ6.js",
+    "bytes": 1669188
+  },
+  {
+    "index": 152,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_31.json",
+    "bytes": 24
+  },
+  {
+    "index": 153,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-build-BP2HpDxC.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-build-BP2HpDxC.js",
+    "bytes": 45547
+  },
+  {
+    "index": 154,
+    "url": "https://chatgpt.com/unauth-mweb/events/business",
+    "status": 204,
+    "mimeType": "x-unknown",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/events/business.bin",
+    "bytes": 0
+  },
+  {
+    "index": 155,
+    "url": "https://chatgpt.com/unauth-mweb/events/business",
+    "status": 204,
+    "mimeType": "x-unknown",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/events/business_2.bin",
+    "bytes": 0
+  },
+  {
+    "index": 156,
+    "url": "https://chatgpt.com/ces/v1/log_event",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/log_event_2.json",
+    "bytes": 16
+  },
+  {
+    "index": 157,
+    "url": "https://chatgpt.com/ces/v1/log_event",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/log_event_3.json",
+    "bytes": 16
+  },
+  {
+    "index": 158,
+    "url": "https://chatgpt.com/unauth-mweb/events/statsc/flush",
+    "status": 200,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 159,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_32.json",
+    "bytes": 24
+  },
+  {
+    "index": 160,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-source-footnote-DSnbcjMR.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-source-footnote-DSnbcjMR.js",
+    "bytes": 2583
+  },
+  {
+    "index": 161,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_33.json",
+    "bytes": 24
+  },
+  {
+    "index": 162,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-conversation-source-sources-FR_d40YQ.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-conversation-source-sources-FR_d40YQ.js",
+    "bytes": 8578
+  },
+  {
+    "index": 163,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_34.json",
+    "bytes": 24
+  },
+  {
+    "index": 164,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-kLhjPQZU.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-kLhjPQZU.js",
+    "bytes": 1682
+  },
+  {
+    "index": 165,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_35.json",
+    "bytes": 24
+  },
+  {
+    "index": 166,
+    "url": "https://chatgpt.com/unauth-mweb/assets/en-US-BicuE-G6.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/en-US-BicuE-G6.js",
+    "bytes": 26591
+  },
+  {
+    "index": 167,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_36.json",
+    "bytes": 24
+  },
+  {
+    "index": 168,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-D3ykwFR_.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-D3ykwFR_.js",
+    "bytes": 330994
+  },
+  {
+    "index": 169,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_37.json",
+    "bytes": 24
+  },
+  {
+    "index": 170,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CD7KoZJj.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CD7KoZJj.js",
+    "bytes": 399
+  },
+  {
+    "index": 171,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_38.json",
+    "bytes": 24
+  },
+  {
+    "index": 172,
+    "url": "https://chatgpt.com/unauth-mweb/assets/client-locale-CN803SAi.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/client-locale-CN803SAi.js",
+    "bytes": 37606
+  },
+  {
+    "index": 173,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_39.json",
+    "bytes": 24
+  },
+  {
+    "index": 174,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-B565qzRb.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-B565qzRb.js",
+    "bytes": 218182
+  },
+  {
+    "index": 175,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_40.json",
+    "bytes": 24
+  },
+  {
+    "index": 176,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CZTzyHDn.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CZTzyHDn.js",
+    "bytes": 2947
+  },
+  {
+    "index": 177,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_41.json",
+    "bytes": 24
+  },
+  {
+    "index": 178,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-CSxjlD7k.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-CSxjlD7k.js",
+    "bytes": 22126
+  },
+  {
+    "index": 179,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_42.json",
+    "bytes": 24
+  },
+  {
+    "index": 180,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-_p5mem6r.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-_p5mem6r.js",
+    "bytes": 1216
+  },
+  {
+    "index": 181,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_43.json",
+    "bytes": 24
+  },
+  {
+    "index": 182,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-LWZ2Y89C.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-LWZ2Y89C.js",
+    "bytes": 70
+  },
+  {
+    "index": 183,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_44.json",
+    "bytes": 24
+  },
+  {
+    "index": 184,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-9v5LVKxb.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-9v5LVKxb.js",
+    "bytes": 70
+  },
+  {
+    "index": 185,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_45.json",
+    "bytes": 24
+  },
+  {
+    "index": 186,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-native-bottom-sheet-CUd0H26z.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-native-bottom-sheet-CUd0H26z.js",
+    "bytes": 83166
+  },
+  {
+    "index": 187,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_46.json",
+    "bytes": 24
+  },
+  {
+    "index": 188,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DGGG_zSd.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DGGG_zSd.js",
+    "bytes": 255
+  },
+  {
+    "index": 189,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_47.json",
+    "bytes": 24
+  },
+  {
+    "index": 190,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-application-presentation-loader-D6QTFlrl.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-application-presentation-loader-D6QTFlrl.js",
+    "bytes": 785
+  },
+  {
+    "index": 191,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_48.json",
+    "bytes": 24
+  },
+  {
+    "index": 192,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-yZ07CxQ7.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-yZ07CxQ7.js",
+    "bytes": 110
+  },
+  {
+    "index": 193,
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token&csp_reporter=lightweight-v1&csp_release=caec9546a09f3a40d93c2b86eabf30c09fd05806",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/telemetry/intake_49.json",
+    "bytes": 24
+  },
+  {
+    "index": 194,
+    "url": "https://chatgpt.com/unauth-mweb/assets/legacy-a-DJA-e5RO.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/legacy-a-DJA-e5RO.js",
+    "bytes": 15119
+  },
+  {
+    "index": 195,
+    "url": "https://chatgpt.com/unauth-mweb/assets/dil-worker/dil-worker-frame-html-wyk9jG4F.html",
+    "status": 200,
+    "mimeType": "text/html",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/dil-worker/dil-worker-frame-html-wyk9jG4F.html",
+    "bytes": 2145
+  },
+  {
+    "index": 196,
+    "url": "https://chatgpt.com/unauth-mweb/assets/dil-worker/evaluator-D2YTUzoM.js",
+    "status": 200,
+    "mimeType": "text/javascript",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/assets/dil-worker/evaluator-D2YTUzoM.js",
+    "bytes": 522108
+  },
+  {
+    "index": 197,
+    "url": "https://chatgpt.com/unauth-mweb/events/statsc/flush",
+    "status": 200,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 198,
+    "url": "https://chatgpt.com/unauth-mweb/events/performance",
+    "status": 204,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 199,
+    "url": "https://chatgpt.com/unauth-mweb/events/app-entry",
+    "status": 204,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 200,
+    "url": "https://chatgpt.com/unauth-mweb/conversation/prepare",
+    "status": 200,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 201,
+    "url": "https://chatgpt.com/unauth-mweb/sentinel/chat-requirements/prepare",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/sentinel/chat-requirements/prepare_3.json",
+    "bytes": 93550
+  },
+  {
+    "index": 202,
+    "url": "https://chatgpt.com/unauth-mweb/conversation/updates?operationId=0bfff2dd-8d84-4e9c-9143-c94ee31bc39a",
+    "status": 200,
+    "mimeType": "application/vnd.openai.conversation-source+ndjson",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 203,
+    "url": "https://chatgpt.com/ces/v1/log_event",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/log_event_4.json",
+    "bytes": 16
+  },
+  {
+    "index": 204,
+    "url": "https://chatgpt.com/backend-api/sentinel/req",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/backend-api/sentinel/req.json",
+    "bytes": 25290
+  },
+  {
+    "index": 205,
+    "url": "https://chatgpt.com/unauth-mweb/sentinel/chat-requirements/finalize",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/unauth-mweb/sentinel/chat-requirements/finalize_3.json",
+    "bytes": 3061
+  },
+  {
+    "index": 206,
+    "url": "https://chatgpt.com/unauth-mweb/events/business",
+    "status": 204,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 207,
+    "url": "https://chatgpt.com/ces/v1/log_event",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/log_event_5.json",
+    "bytes": 16
+  },
+  {
+    "index": 208,
+    "url": "https://chatgpt.com/ces/v1/log_event",
+    "status": 202,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/ces/v1/log_event_6.json",
+    "bytes": 16
+  },
+  {
+    "index": 209,
+    "url": "https://chatgpt.com/unauth-mweb/events/statsc/flush",
+    "status": 200,
+    "mimeType": "x-unknown",
+    "saved": false,
+    "reason": "No response body in HAR"
+  },
+  {
+    "index": 210,
+    "url": "https://chatgpt.com/backend-api/sentinel/ping",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/backend-api/sentinel/ping.json",
+    "bytes": 15
+  },
+  {
+    "index": 211,
+    "url": "https://chatgpt.com/backend-api/sentinel/req",
+    "status": 200,
+    "mimeType": "application/json",
+    "saved": true,
+    "file": "chatgpt.com/backend-api/sentinel/req_2.json",
+    "bytes": 25166
+  }
+]

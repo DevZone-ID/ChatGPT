@@ -6,10 +6,10 @@ Repository ini menyediakan kumpulan resource ChatGPT yang dapat diakses melalui 
 
 1. Gunakan base URL berikut untuk mengonversi relative path menjadi absolute URL:
 
-   `https://github.com/DevZone-ID/ChatGPT/`
+   `https://github.com/DevZone-ID/ChatGPT/blob/main/`
 
    Contoh:
-   `example.json` → `https://github.com/DevZone-ID/ChatGPT/example.json`
+   `example.json` → `https://github.com/DevZone-ID/ChatGPT/blob/main/example.json`
 
 2. Gunakan absolute URL hasil konversi untuk membaca file.
 

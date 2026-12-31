@@ -1,35 +1,35 @@
-Repository: ChatGPT
+# Repository: ChatGPT
 
 Repository ini menyediakan kumpulan resource ChatGPT yang dapat diakses melalui URL. Resource mencakup arsip, metadata, dan struktur direktori.
 
-Rules
+# Rules
 
 1. Gunakan base URL berikut untuk mengonversi relative path menjadi absolute URL:
-   
-   "https://github.com/DevZone-ID/ChatGPT/"
-   
+
+   `https://github.com/DevZone-ID/ChatGPT/`
+
    Contoh:
-   "example.json" → "https://github.com/DevZone-ID/ChatGPT/example.json"
+   `example.json` → `https://github.com/DevZone-ID/ChatGPT/example.json`
 
 2. Gunakan absolute URL hasil konversi untuk membaca file.
 
-Discovery
+# Discovery
 
 Sebelum mengakses resource, baca informasi dasar repository berikut:
 
-1. Repository Information
-   
-   File: "repository-info.json"
-   
+1. **Repository Information**
+
+   File: `repository-info.json`
+
    Untuk mengetahui informasi umum repository, metadata, karakteristik, dan batas resource.
 
-2. Directory Structure
-   
-   File: "chatgpt.com-structure.txt"
-   
-   Untuk mengetahui struktur direktori "chatgpt.com", termasuk direktori, nama file, dan relative path yang tersedia.
+2. **Directory Structure**
 
-Workflow
+   File: `chatgpt.com-structure.txt`
+
+   Untuk mengetahui struktur direktori `chatgpt.com`, termasuk direktori, nama file, dan relative path yang tersedia.
+
+# Workflow
 
 1. Tentukan resource yang dibutuhkan berdasarkan permintaan.
 2. Periksa struktur direktori untuk menemukan lokasi resource.
@@ -38,7 +38,7 @@ Workflow
 5. Baca konten resource melalui URL tersebut.
 6. Gunakan hasil pembacaan untuk memenuhi permintaan.
 
-Important Rules
+# Important Rules
 
 - Gunakan metadata untuk memahami karakteristik dan batas resource.
 - Gunakan struktur direktori sebagai referensi navigasi.

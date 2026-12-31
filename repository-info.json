@@ -1,6 +1,6 @@
 {
   "name": "ChatGPT",
-  "format": "ZIP",
+  "type": "resource_repository",
   "statistics": {
     "total_files": 201,
     "total_directories": 20,
@@ -10,7 +10,7 @@
     "compression_ratio": 69.56
   },
   "structure": {
-    "root_directory": "chatgpt.com/",
+    "root_directory": "/",
     "maximum_depth": 8,
     "file_extensions": {
       ".js": 150,

@@ -1,0 +1,1 @@
+import{_i as a}from"./legacy-octane-shell-shared-DZaMYzGV.js";var e=(e,s)=>a({flush:"sync",initialValue:s,key:e,namespace:"canonical-dil-stream-revision"});export{e as t};

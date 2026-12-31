@@ -1,0 +1,1 @@
+var e=({clickTarget:e,dialog:t,dismissOnBackdropPress:n,pointerDownTarget:r})=>n&&e===t&&r===t;export{e as t};

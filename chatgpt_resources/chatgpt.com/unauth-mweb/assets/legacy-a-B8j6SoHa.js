@@ -1,0 +1,1 @@
+var e=new WeakMap,t=(t,n)=>(e.set(t,n),()=>{e.get(t)===n&&e.delete(t)}),n=(t,n)=>{var r;return((r=e.get(t))==null?void 0:r(n))===!0};export{n,t};

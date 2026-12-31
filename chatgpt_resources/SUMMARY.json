@@ -1,0 +1,15 @@
+{
+  "source_file": "chatgpt.com.har",
+  "total_entries": 211,
+  "extracted_response_bodies": 199,
+  "entries_without_extractable_body": 12,
+  "mime_types": {
+    "x-unknown": 14,
+    "application/json": 66,
+    "text/javascript": 124,
+    "image/svg+xml": 1,
+    "application/vnd.openai.conversation-source+ndjson": 2,
+    "application/javascript": 2,
+    "text/html": 2
+  }
+}

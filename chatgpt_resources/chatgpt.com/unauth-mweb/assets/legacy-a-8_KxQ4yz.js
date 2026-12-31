@@ -1,0 +1,1 @@
+function e(e){let t=e.indexOf(`?`),n=e.indexOf(`#`);if(t===-1||n!==-1&&n<t)return e;let r=n===-1?e.length:n;return e.slice(0,t+1)+e.slice(t+1,r).replace(/(^|&)oppref=/g,`$1%6Fppref=`)+e.slice(r)}export{e as t};
